@@ -1,5 +1,7 @@
 # 🧠 The LLM ecosystem: 15 combinations
 
+**Start here:** find the tool you use in the table, then read the result it unlocks.
+
 An LLM on its own answers questions. Combined with the right tool or technique, it does much more.
 
 | #   | LLM +              | Result              |
@@ -23,6 +25,8 @@ An LLM on its own answers questions. Combined with the right tool or technique, 
 ---
 
 # 🧠 L'écosystème des LLM : 15 combinaisons
+
+**Commencer ici :** repère l'outil que tu utilises dans le tableau, puis lis le résultat qu'il débloque.
 
 Un LLM seul répond à des questions. Associé au bon outil ou à la bonne technique, il fait bien plus.
 

@@ -1,5 +1,7 @@
 # 🤖 AI architecture: 5 patterns every engineer should know
 
+**Start here:** read the pattern you need now. Unsure? Start with 01 RAG.
+
 Five patterns for building AI systems: how to give a model fresh knowledge, how agents act, how several agents work together, how to route model calls, and how to specialise a model.
 
 ## 01 · RAG: retrieval-augmented generation
@@ -50,6 +52,8 @@ Train a pre-trained model further on your own examples (LoRA keeps it cheap), ev
 ---
 
 # 🤖 Architecture IA : 5 patterns que tout ingénieur doit connaître
+
+**Commencer ici :** lis le pattern dont tu as besoin maintenant. Tu hésites ? Commence par 01 RAG.
 
 Cinq patterns pour construire des systèmes d'IA : comment donner des connaissances fraîches à un modèle, comment les agents agissent, comment plusieurs agents travaillent ensemble, comment router les appels aux modèles et comment spécialiser un modèle.
 

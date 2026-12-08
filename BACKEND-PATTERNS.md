@@ -1,5 +1,7 @@
 # 🏗️ Backend architecture: 11 patterns every engineer should know
 
+**Start here:** read 01 Monolithic first, then the pattern that solves your current problem.
+
 Master distributed systems design with eleven patterns: how to split a system, how services talk, how to keep data consistent, and how to survive failures.
 
 ## 01 · Monolithic architecture: one deployable application
@@ -105,6 +107,8 @@ The client sends a unique `Idempotency-Key` header with a write request. The ser
 ---
 
 # 🏗️ Architecture backend : 11 patterns que tout ingénieur doit connaître
+
+**Commencer ici :** lis d'abord 01 Monolithe, puis le pattern qui résout ton problème actuel.
 
 Maîtrisez la conception de systèmes distribués avec onze patterns : comment découper un système, comment les services communiquent, comment garder les données cohérentes et comment survivre aux pannes.
 

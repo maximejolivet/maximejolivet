@@ -1,5 +1,7 @@
 # 🤖 GitHub repos on AI
 
+**Start here:** pick a category from the list below, then open the repo link you need.
+
 ## 🇬🇧 English
 
 A curated selection of repositories around AI, coding agents and LLMs.
@@ -179,6 +181,8 @@ My installed Claude Code plugins (`/plugin list`):
 ---
 
 # 🤖 Dépôts GitHub sur l'IA
+
+**Commencer ici :** choisis une catégorie dans la liste ci-dessous, puis ouvre le lien du dépôt dont tu as besoin.
 
 ## 🇫🇷 Français
 
