@@ -8,18 +8,18 @@ A curated selection of repositories around AI, coding agents and LLMs.
 
 ## 📑 Categories
 
-- [🤖 Coding agents & Claude Code](#-coding-agents--claude-code-18-repos)
+- [🤖 Coding agents & Claude Code](#-coding-agents--claude-code-22-repos)
 - [🔌 AI Gateways & Routing](#-ai-gateways--routing-2-repos)
 - [📚 Official & reference skills](#-official--reference-skills-3-repos)
 - [🧰 Skill collections](#-skill-collections-13-repos)
 - [🔗 Awesome lists](#-awesome-lists-7-repos)
 - [🧩 MCP servers](#-mcp-servers-3-repos)
 - [💬 Prompts](#-prompts-1-repo)
-- [🔧 Data & Web Tools](#-data--web-tools-6-repos)
-- [🎨 Design & UI generation](#-design--ui-generation-2-repos)
+- [🔧 Data & Web Tools](#-data--web-tools-7-repos)
+- [🎨 Design & UI generation](#-design--ui-generation-11-repos)
 - [🔒 Security](#-security-3-repos)
 
-## 🤖 Coding agents & Claude Code (18 repos)
+## 🤖 Coding agents & Claude Code (22 repos)
 
 | Repo | Description |
 | --- | --- |
@@ -41,6 +41,10 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | `CLAUDE.md` file to reduce Claude output tokens (stops padding & over-explaining) |
 | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | Search 10k+ React/Tailwind components, generate UI with AI right from editor |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | Discover, install and manage agent skills across 75+ coding agents |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Set of 23 dev skills for Claude Code, wired up in a single install |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Cuts the padding: the answer only, no fluff |
+| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Runs OpenAI's Codex inside Claude Code |
+| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | Live view of what Claude Code is doing: context usage, active tools, running agents, todos |
 
 ## 🔌 AI Gateways & Routing (2 repos)
 
@@ -101,7 +105,7 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | --- | --- |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | Share, discover & collect community prompts (formerly Awesome ChatGPT Prompts); free, open source, self-hostable |
 
-## 🔧 Data & Web Tools (6 repos)
+## 🔧 Data & Web Tools (7 repos)
 
 | Repo | Description |
 | --- | --- |
@@ -111,13 +115,23 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | [upstash/context7](https://github.com/upstash/context7) | Up-to-date, version-specific docs & examples for AI assistants (no hallucinations) |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents |
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Strip AI provenance marks (Unicode, bidirectional text, EXIF, XMP) from images, docs |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | What the internet said on a topic over the last 30 days, across social platforms |
 
-## 🎨 Design & UI generation (2 repos)
+## 🎨 Design & UI generation (11 repos)
 
 | Repo | Description |
 | --- | --- |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill for professional UI/UX design intelligence across multiple platforms |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | Open-source Claude Design alternative (desktop app): prototypes, pages, dashboards, slides, video export |
+| [penpot/penpot](https://github.com/penpot/penpot) | Open-source design platform (free alternative to Figma) for product teams |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill: builds pages from 50 finished themes and lints them in a real browser |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram skill: 54 diagram types as self-contained HTML + SVG, no Mermaid |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary for coding agents: 24 commands that fix AI-looking pages |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: write HTML, render MP4 (with Claude Code or Codex) |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Gives coding agents taste: art direction, reference images and a browser check |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski's design engineering skills: beautiful, smooth interface animations |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Production-grade web animation with GSAP |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Build videos in code with React: programmatic, repeatable, no timeline editor |
 
 ## 🔒 Security (3 repos)
 
@@ -127,6 +141,41 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner: analyzes agent skills before install for vulnerabilities, prompt injection and data exfiltration (71 patterns, 17 categories) |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | Trail of Bits skills for security research, vulnerability detection and audit workflows |
 
+## 🧩 Claude Code plugins
+
+My installed Claude Code plugins (`/plugin list`):
+
+| Plugin | Source | Status |
+| --- | --- | --- |
+| brag | `brag@brag` | Enabled |
+| frontend-design | `frontend-design@claude-plugins-official` | Enabled |
+| i-have-adhd | `i-have-adhd@i-have-adhd` | Enabled |
+| max | `max@max` | Enabled |
+| playwright | `playwright@claude-plugins-official` | Enabled |
+| vercel | `vercel@claude-plugins-official` | Enabled |
+| astryx | `astryx@astryx` | Enabled |
+| floorplan | `floorplan@floorplan` | Enabled |
+| claude-mem | `claude-mem@thedotmack` | Enabled |
+| ponytail | `ponytail@ponytail` | Enabled |
+| rea-video | `rea-video@rea-video` | Enabled |
+| unslop | `unslop@heydamir` | Enabled |
+| superpowers | `superpowers@superpowers-dev` | Enabled |
+| document-skills | `document-skills@anthropic-agent-skills` | Enabled |
+| example-skills | `example-skills@anthropic-agent-skills` | Enabled |
+| claude-api | `claude-api@anthropic-agent-skills` | Enabled |
+| academy-guide | `academy-guide@anthropic-agent-skills` | Enabled |
+| discernment-nudge | `discernment-nudge@anthropic-agent-skills` | Enabled |
+| mattpocock-skills | `mattpocock-skills@mattpocock` | Enabled |
+| agent-skills | `agent-skills@addy-agent-skills` | Enabled |
+| agentic-awesome-skills | `agentic-awesome-skills@agentic-awesome-skills` | Enabled |
+| fullstack-dev-skills | `fullstack-dev-skills@fullstack-dev-skills` | Enabled |
+| playwright-skill | `playwright-skill@playwright-skill` | Enabled |
+| marketing-skills | `marketing-skills@marketingskills` | Enabled |
+| humanizer | `humanizer@humanizer` | Enabled |
+| nuxt-seo | `nuxt-seo@claude-skills` | Disabled |
+| cc-plugin-agents-md, cc-plugin-easel, cc-plugin-plugin-authoring, cc-plugin-privacy, cc-plugin-telemetry, cc-plugin-verbs | built-in | Enabled |
+| cc-plugin-you-should-know | built-in | Disabled |
+
 ---
 
 # 🤖 Dépôts GitHub sur l'IA
@@ -135,7 +184,7 @@ A curated selection of repositories around AI, coding agents and LLMs.
 
 Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 
-## 🤖 Agents de codage et Claude Code (18 repos)
+## 🤖 Agents de codage et Claude Code (22 repos)
 
 | Dépôt | Description |
 | --- | --- |
@@ -157,6 +206,10 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | Fichier `CLAUDE.md` pour réduire tokens sortie Claude (arrête le rembourrage) |
 | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | Cherchez 10k+ composants React/Tailwind, générez UI avec IA directement depuis l'éditeur |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | Découvrir, installer et gérer compétences d'agents sur 75+ agents de codage |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ensemble de 23 skills de développement pour Claude Code, installés en une seule fois |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Retire le superflu : la réponse seule, sans blabla |
+| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Fait tourner Codex d'OpenAI dans Claude Code |
+| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | Vue en direct de ce que fait Claude Code : contexte utilisé, outils actifs, agents, tâches |
 
 ## 🔌 Gateways et routage IA (2 repos)
 
@@ -217,7 +270,7 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | --- | --- |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | Partager, découvrir & collecter invites communauté (ex Awesome ChatGPT Prompts) ; gratuit, open source |
 
-## 🔧 Outils de données et web (6 repos)
+## 🔧 Outils de données et web (7 repos)
 
 | Dépôt | Description |
 | --- | --- |
@@ -227,13 +280,23 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | [upstash/context7](https://github.com/upstash/context7) | Docs à jour & exemples code spécifiques version pour assistants IA (pas hallucinations) |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | CLI d'automatisation du navigateur pour agents IA |
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Supprimer marques provenance IA (Unicode, bidirectionnel, EXIF, XMP) des images/docs |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Ce que le web a dit sur un sujet pendant les 30 derniers jours, sur les réseaux sociaux |
 
-## 🎨 Génération de design et interface utilisateur (2 repos)
+## 🎨 Génération de design et interface utilisateur (11 repos)
 
 | Dépôt | Description |
 | --- | --- |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Compétence IA pour design UI/UX professionnel multi-plateforme |
+| [penpot/penpot](https://github.com/penpot/penpot) | Plateforme de design open source (alternative gratuite à Figma) pour les équipes produit |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Skill anti « slop IA » : construit des pages à partir de 50 thèmes finis et les vérifie dans un vrai navigateur |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill de diagrammes éditoriaux : 54 types de diagrammes en HTML + SVG autonome, sans Mermaid |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Vocabulaire de design pour agents de codage : 24 commandes qui corrigent les pages à l'allure IA |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Éditeur vidéo IA open source : on écrit du HTML, on rend un MP4 (avec Claude Code ou Codex) |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | Alternative open source Claude Design (app bureau) : prototypes, pages, dashboards, vidéos |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Donne du goût aux agents de codage : direction artistique, images de référence et contrôle dans le navigateur |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills de design engineering d'Emil Kowalski : animations d'interface belles et fluides |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Animation web de niveau production avec GSAP |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Créer des vidéos en code avec React : programmatique, reproductible, sans éditeur de timeline |
 
 ## 🔒 Sécurité (3 repos)
 
@@ -242,3 +305,38 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Compétence auditeur sécurité : 6 phases (reconnaissance, hunting, validation, reporting) |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scanneur sécurité : analyser compétences agents avant installation, dont injection de prompt et exfiltration de données (71 patterns, 17 catégories) |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | Compétences Trail of Bits pour recherche en sécurité, détection de vulnérabilités et audits |
+
+## 🧩 Plugins Claude Code
+
+Mes plugins Claude Code installés (`/plugin list`) :
+
+| Plugin | Source | État |
+| --- | --- | --- |
+| brag | `brag@brag` | Activé |
+| frontend-design | `frontend-design@claude-plugins-official` | Activé |
+| i-have-adhd | `i-have-adhd@i-have-adhd` | Activé |
+| max | `max@max` | Activé |
+| playwright | `playwright@claude-plugins-official` | Activé |
+| vercel | `vercel@claude-plugins-official` | Activé |
+| astryx | `astryx@astryx` | Activé |
+| floorplan | `floorplan@floorplan` | Activé |
+| claude-mem | `claude-mem@thedotmack` | Activé |
+| ponytail | `ponytail@ponytail` | Activé |
+| rea-video | `rea-video@rea-video` | Activé |
+| unslop | `unslop@heydamir` | Activé |
+| superpowers | `superpowers@superpowers-dev` | Activé |
+| document-skills | `document-skills@anthropic-agent-skills` | Activé |
+| example-skills | `example-skills@anthropic-agent-skills` | Activé |
+| claude-api | `claude-api@anthropic-agent-skills` | Activé |
+| academy-guide | `academy-guide@anthropic-agent-skills` | Activé |
+| discernment-nudge | `discernment-nudge@anthropic-agent-skills` | Activé |
+| mattpocock-skills | `mattpocock-skills@mattpocock` | Activé |
+| agent-skills | `agent-skills@addy-agent-skills` | Activé |
+| agentic-awesome-skills | `agentic-awesome-skills@agentic-awesome-skills` | Activé |
+| fullstack-dev-skills | `fullstack-dev-skills@fullstack-dev-skills` | Activé |
+| playwright-skill | `playwright-skill@playwright-skill` | Activé |
+| marketing-skills | `marketing-skills@marketingskills` | Activé |
+| humanizer | `humanizer@humanizer` | Activé |
+| nuxt-seo | `nuxt-seo@claude-skills` | Désactivé |
+| cc-plugin-agents-md, cc-plugin-easel, cc-plugin-plugin-authoring, cc-plugin-privacy, cc-plugin-telemetry, cc-plugin-verbs | intégrés | Activés |
+| cc-plugin-you-should-know | intégré | Désactivé |

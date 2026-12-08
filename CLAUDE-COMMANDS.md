@@ -730,3 +730,738 @@ With text in the prompt, clears the draft. With an empty prompt, opens rewind, t
 | `Option+O` / `Alt+O` | Turn fast mode on or off |
 
 On macOS, some `Option` shortcuts require setting Option as Meta in your terminal.
+
+---
+
+# COMMANDES CLAUDE CODE
+
+Référence des commandes de Claude Code, avec des exemples. Vérifiée avec Claude Code 2.1.327 (novembre 2026). Pour la liste complète et à jour, tape `/help` dans une session ou consulte la [référence officielle des commandes](https://code.claude.com/docs/en/commands).
+
+---
+
+## COMMANDES SLASH (dans une session)
+
+Elles se tapent dans l'invite de Claude Code, en commençant par `/`.
+
+### `/help`
+
+Affiche l'aide et la liste des commandes disponibles. Passe le nom d'une commande pour voir son usage.
+
+```
+> /help
+> /help compact
+```
+
+### `/clear`
+
+Démarre une nouvelle conversation avec un contexte vide. À utiliser quand tu changes de sujet, pour que l'ancien contexte ne pollue pas les nouvelles réponses. Alias : `/reset`, `/new`.
+
+```
+> /clear
+> /clear auth-refactor
+```
+
+Le nom facultatif étiquette la conversation précédente dans le sélecteur de `/resume`.
+
+### `/compact`
+
+Résume la conversation pour libérer de la place dans le contexte, sans l'effacer. À utiliser sur une longue session qui a encore besoin de son historique.
+
+```
+> /compact
+> /compact ne garde que les décisions sur l'authentification
+```
+
+Tout ce qui suit `/compact` sert d'instructions pour le résumé.
+
+### `/resume`
+
+Rouvre une session précédente par son ID ou son nom, ou depuis une liste, pour reprendre où tu t'étais arrêté.
+
+```
+> /resume
+> /resume auth-refactor
+```
+
+### `/rename`
+
+Renomme la session en cours, pour la retrouver facilement dans `/resume`. Sans nom, Claude en génère un.
+
+```
+> /rename auth-refactor
+```
+
+### `/rewind`
+
+Ramène la conversation, le code ou les deux à un point antérieur. Alias : `/checkpoint`, `/undo`.
+
+```
+> /rewind
+```
+
+### `/branch`
+
+Crée une branche de la conversation à ce point, pour tester une autre piste sans perdre la courante.
+
+```
+> /branch try-redis-cache
+```
+
+### `/btw`
+
+Pose une question annexe sur la session, sans l'ajouter à la conversation.
+
+```
+> /btw quel fichier contient la configuration de la base de données ?
+```
+
+### `/model`
+
+Change de modèle et l'enregistre comme défaut pour les nouvelles sessions. Dans le sélecteur, appuie sur `s` sur une ligne pour ne changer que pour la session en cours.
+
+```
+> /model
+> /model fable
+> /model opus
+> /model sonnet
+> /model haiku
+```
+
+Utilise un modèle plus grand pour les raisonnements difficiles, et un plus petit pour les tâches rapides et simples.
+
+### `/effort`
+
+Règle l'effort que le modèle met dans son travail.
+
+```
+> /effort high
+> /effort auto
+> /effort status
+```
+
+Les niveaux vont de `low` à `xhigh`, puis `max`. Les niveaux disponibles dépendent du modèle.
+
+### `/fast`
+
+Active ou désactive le mode rapide.
+
+```
+> /fast on
+> /fast off
+```
+
+### `/plan`
+
+Passe en mode plan : Claude propose un plan avant de modifier quoi que ce soit.
+
+```
+> /plan
+> /plan migrer l'API vers Symfony 8
+```
+
+### `/goal`
+
+Fixe une condition. Claude continue de travailler sur plusieurs tours jusqu'à ce qu'elle soit remplie.
+
+```
+> /goal tous les tests du dossier api passent
+> /goal clear
+```
+
+### `/background`
+
+Détache la session pour qu'elle tourne en agent de fond, ce qui libère le terminal.
+
+```
+> /background
+> /background puis ouvre une pull request en brouillon
+```
+
+### `/tasks`
+
+Affiche et gère les tâches de fond de la session en cours, comme les shells et les sous-agents.
+
+```
+> /tasks
+```
+
+### `/diff`
+
+Relit les modifications de l'arbre de travail, y compris les éditions faites par Claude jusqu'ici.
+
+```
+> /diff
+```
+
+### `/config`
+
+Ouvre l'écran des réglages (thème, verbosité, valeurs par défaut, etc.). Passe `clé=valeur` pour changer un réglage directement.
+
+```
+> /config
+> /config theme=dark
+```
+
+### `/permissions`
+
+Affiche et modifie les outils que Claude peut utiliser sans demander. Utile pour autoriser une commande que tu lances souvent, comme les tests.
+
+```
+> /permissions
+```
+
+Dans la liste, tu peux ajouter une règle comme `Bash(npm run test:*)` pour autoriser les commandes de test sans demande à chaque fois.
+
+### `/memory`
+
+Modifie les fichiers de mémoire (CLAUDE.md) que Claude lit au début de chaque session, et gère la mémoire automatique. Sert à mémoriser les règles du projet, comme « utilise toujours pnpm » ou « réponds en français ».
+
+```
+> /memory
+```
+
+### `/init`
+
+Analyse le projet et crée un fichier CLAUDE.md qui décrit sa structure, ses commandes et ses conventions.
+
+```
+> /init
+```
+
+À lancer une fois, à la racine d'un nouveau projet.
+
+### `/import`
+
+Importe la configuration de OpenAI Codex, Gemini CLI ou Cursor dans Claude Code.
+
+```
+> /import codex --dry-run
+```
+
+### `/agents`
+
+Rappelle comment créer des sous-agents : demande directement à Claude, ou modifie `.claude/agents/` ou `~/.claude/agents/`. Par exemple, un agent « relecteur sécurité » qui ne fait que lire le code.
+
+```
+> /agents
+```
+
+### `/skills`
+
+Liste les skills disponibles, avec un filtre par nom, description ou source.
+
+```
+> /skills
+```
+
+### `/plugin`
+
+Gère les plugins Claude Code : parcourir, installer, activer ou supprimer.
+
+```
+> /plugin
+> /plugin list
+```
+
+### `/mcp`
+
+Affiche les serveurs MCP connectés (outils et services externes) et leur état. Sert à vérifier qu'une intégration fonctionne, à l'authentifier ou à la reconnecter.
+
+```
+> /mcp
+> /mcp reconnect all
+```
+
+### `/hooks`
+
+Affiche les hooks configurés : des commandes shell lancées automatiquement lors d'événements, comme après chaque modification de fichier.
+
+```
+> /hooks
+```
+
+Exemple d'usage : lancer un linter à chaque fois que Claude modifie un fichier `.ts`.
+
+### `/add-dir`
+
+Ajoute un dossier à la session, pour que Claude puisse aussi y lire et modifier des fichiers. Utile quand un projet s'étend sur plusieurs dossiers.
+
+```
+> /add-dir ~/Sites/mon-autre-projet
+```
+
+### `/cd`
+
+Déplace la session vers un autre répertoire de travail, en gardant la conversation.
+
+```
+> /cd ~/Sites/mon-autre-projet
+```
+
+### `/context`
+
+Affiche la part de la fenêtre de contexte utilisée et ce qui la remplit. À utiliser quand les réponses commencent à se dégrader dans une longue session.
+
+```
+> /context
+```
+
+### `/usage`
+
+Affiche le coût de la session, les limites d'utilisation de ton forfait et les statistiques d'activité. `/cost` et `/stats` sont des alias.
+
+```
+> /usage
+```
+
+### `/insights`
+
+Génère un rapport HTML sur ton utilisation de Claude Code à travers tes sessions récentes.
+
+```
+> /insights
+```
+
+### `/status`
+
+Ouvre l'onglet Status des réglages : version, modèle, compte et connectivité.
+
+```
+> /status
+```
+
+### `/doctor`
+
+Lance un diagnostic de l'installation, des réglages, des extensions et des fichiers CLAUDE.md, puis propose des corrections que Claude applique après ta confirmation. Alias : `/checkup`.
+
+```
+> /doctor
+```
+
+### `/ide`
+
+Connecte Claude Code à ton IDE (par exemple VS Code), pour qu'il voie le fichier ouvert et la sélection.
+
+```
+> /ide
+```
+
+### `/sandbox`
+
+Active ou désactive le mode bac à sable, sur les plateformes compatibles.
+
+```
+> /sandbox
+```
+
+### `/remote-control`
+
+Rend la session accessible depuis claude.ai ou l'application Claude, pour la suivre depuis un autre appareil.
+
+```
+> /remote-control
+```
+
+### `/teleport`
+
+Ramène une session cloud dans ce terminal, avec sa branche et sa conversation. Alias : `/tp`.
+
+```
+> /teleport
+```
+
+### `/export` et `/copy`
+
+`/export` enregistre la conversation en texte brut. `/copy` copie la dernière réponse dans le presse-papiers, ou la N-ième plus récente.
+
+```
+> /export notes-session.txt
+> /copy
+> /copy 2
+```
+
+### `/release-notes`
+
+Affiche le journal des modifications dans un sélecteur de versions.
+
+```
+> /release-notes
+```
+
+### `/login` et `/logout`
+
+Connecte ou déconnecte ton compte Anthropic.
+
+```
+> /login
+> /logout
+```
+
+### `/exit`
+
+Quitte Claude Code. Alias : `/quit`.
+
+```
+> /exit
+```
+
+### REVUE, VÉRIFICATION ET AUTOMATISATION
+
+#### `/code-review`
+
+Relit le diff en cours, ou une PR, une branche ou un chemin donné, et signale les bugs probables. `/review` est un alias.
+
+```
+> /code-review
+> /code-review 42
+> /code-review high --fix
+> /code-review 42 --comment
+```
+
+`42` est un numéro de PR donné en exemple. `--fix` applique les constats et `--comment` les publie sur la PR.
+
+#### `/ultrareview`
+
+Lance une revue de code approfondie, multi-agents, dans un bac à sable cloud.
+
+```
+> /ultrareview
+> /ultrareview 42
+```
+
+#### `/security-review`
+
+Revue de sécurité des modifications de la branche courante : injections, problèmes d'authentification, exposition de données.
+
+```
+> /security-review
+```
+
+#### `/simplify`
+
+Relit le code modifié et applique des nettoyages : réutilisation, logique plus simple, meilleures performances. Il ne cherche pas les bugs ; utilise `/code-review` pour cela.
+
+```
+> /simplify
+> /simplify src/components
+```
+
+#### `/run` et `/verify`
+
+`/run` lance et pilote ton application pour voir une modification fonctionner. `/verify` construit et lance l'application pour confirmer qu'une modification fait ce qu'elle doit.
+
+```
+> /run
+> /verify
+```
+
+#### `/debug`
+
+Active les logs de débogage pour la session et dépanne les problèmes à partir du journal.
+
+```
+> /debug le serveur MCP ne démarre pas
+```
+
+#### `/batch`
+
+Orchestre une modification importante dans toute la base de code, avec un travail découpé et exécuté en parallèle.
+
+```
+> /batch remplacer moment.js par date-fns dans tout le projet
+```
+
+#### `/deep-research`
+
+Recherche sur le web, recoupe les sources et rédige un rapport sourcé.
+
+```
+> /deep-research comparer Vue et Svelte pour une app mobile-first
+```
+
+#### `/fewer-permission-prompts`
+
+Analyse tes sessions passées à la recherche de commandes courantes en lecture seule, et ajoute une liste d'autorisations aux réglages du projet.
+
+```
+> /fewer-permission-prompts
+```
+
+#### `/loop`
+
+Relance un prompt ou une commande à intervalle fixe tant que la session reste ouverte. Utile pour surveiller quelque chose.
+
+```
+> /loop 5m vérifie si le déploiement est terminé
+> /loop 10m /code-review
+```
+
+`5m` et `10m` sont des intervalles. Sans intervalle, Claude choisit lui-même le rythme.
+
+#### `/schedule`
+
+Crée une tâche cloud planifiée (anciennement routines) qui s'exécute selon un planning cron, ou une seule fois à une heure donnée. Alias : `/routines`.
+
+```
+> /schedule chaque lundi à 9h, résume les PR ouvertes
+> /schedule demain à 15h, rappelle-moi de vérifier la release de production
+```
+
+### COMMANDES SUPPRIMÉES
+
+| Commande | Remplacement |
+| --- | --- |
+| `/vim` | `/config`, puis Editor mode |
+| `/pr-comments` | Demande directement à Claude de lire les commentaires de la PR |
+| `/ultraplan` | Mode plan, avec `/plan` ou `Shift+Tab` |
+
+---
+
+## COMMANDES TERMINAL (hors session)
+
+Elles se lancent directement dans le shell.
+
+### `claude`
+
+Démarre une session interactive dans le dossier courant.
+
+```bash
+cd ~/Sites/maximejolivet
+claude
+```
+
+### `claude "question"`
+
+Démarre une session avec un premier message déjà envoyé.
+
+```bash
+claude "explique l'architecture de ce projet"
+```
+
+### `claude -p "question"`
+
+Mode non interactif : affiche la réponse et quitte. Idéal dans les scripts et les pipes.
+
+```bash
+claude -p "résume ce fichier en trois points" < README.md
+git diff | claude -p "écris un message de commit pour ces modifications"
+claude -p "liste les TODO" --output-format json
+claude -p --max-turns 3 --max-budget-usd 5 "corrige les erreurs de types"
+```
+
+`--max-turns` et `--max-budget-usd` limitent une exécution dans ce mode.
+
+### `claude -c`
+
+Reprend la conversation la plus récente dans le dossier courant.
+
+```bash
+claude -c
+```
+
+### `claude -r`
+
+Reprend une session par son ID ou son nom, ou ouvre un sélecteur pour en choisir une.
+
+```bash
+claude -r
+claude -r "auth-refactor" "termine cette PR"
+```
+
+### `claude -n`
+
+Nomme la session, pour la retrouver et la reprendre plus tard.
+
+```bash
+claude -n "auth-refactor"
+```
+
+### `claude -w`
+
+Démarre Claude dans un worktree git isolé, sous `.claude/worktrees/`. Utile pour mener plusieurs tâches en parallèle.
+
+```bash
+claude -w feature-auth
+```
+
+### Options de session
+
+Règle le modèle, l'effort, le mode de permission ou des dossiers supplémentaires au démarrage.
+
+```bash
+claude --model sonnet
+claude --effort high
+claude --permission-mode plan
+claude --add-dir ../mon-autre-projet
+```
+
+### `claude --bg`
+
+Démarre une session en agent de fond et rend la main immédiatement.
+
+```bash
+claude --bg "lance la suite de tests et corrige les échecs"
+```
+
+### `claude agents`
+
+Ouvre la vue des agents, pour suivre et lancer des sessions de fond en parallèle.
+
+```bash
+claude agents
+```
+
+### Commandes des sessions de fond
+
+Se rattacher à une session de fond, lire sa sortie, l'arrêter, la relancer ou la retirer de la liste.
+
+```bash
+claude attach 7c5dcf5d
+claude logs 7c5dcf5d
+claude stop 7c5dcf5d
+claude respawn 7c5dcf5d
+claude rm 7c5dcf5d
+```
+
+`7c5dcf5d` est un ID de session donné en exemple.
+
+### `claude update`
+
+Met à jour Claude Code vers la dernière version.
+
+```bash
+claude update
+```
+
+### `claude install`
+
+Installe ou réinstalle le binaire natif, à une version ou un canal donné.
+
+```bash
+claude install stable
+claude install latest
+```
+
+### `claude auth`
+
+Se connecte ou se déconnecte, ou affiche l'état de l'authentification, depuis le terminal.
+
+```bash
+claude auth login
+claude auth status --text
+claude auth logout
+```
+
+### `claude mcp`
+
+Gère les serveurs MCP depuis le terminal. Par exemple, les lister, en ajouter un ou lancer son flux OAuth.
+
+```bash
+claude mcp list
+claude mcp add mon-serveur -- npx -y mon-paquet-mcp
+claude mcp login mon-serveur
+```
+
+Pour garder les jetons hors de la ligne de commande, `claude mcp add-json <nom> -` lit le JSON du serveur sur l'entrée standard.
+
+### `claude plugin`
+
+Gère les plugins depuis le terminal. Alias : `claude plugins`.
+
+```bash
+claude plugin install code-review@claude-plugins-official
+```
+
+### `claude remote-control`
+
+Démarre un serveur Remote Control, pour piloter Claude Code depuis claude.ai ou l'application Claude. Alias : `claude rc`.
+
+```bash
+claude remote-control
+```
+
+### `claude import`
+
+Démarre une session qui importe la configuration d'autres agents de codage dans Claude Code.
+
+```bash
+claude import codex --dry-run
+```
+
+### `claude ultrareview`
+
+Lance une ultrareview sans session interactive et affiche les constats. Utile en CI.
+
+```bash
+claude ultrareview 42 --json
+```
+
+### `claude setup-token`
+
+Génère un jeton OAuth longue durée pour la CI et les scripts. Nécessite un abonnement Claude.
+
+```bash
+claude setup-token
+```
+
+### `claude doctor`
+
+Affiche un diagnostic en lecture seule de l'installation et des réglages, sans démarrer de session.
+
+```bash
+claude doctor
+```
+
+---
+
+## RACCOURCIS UTILES
+
+### `!commande`
+
+Lance une commande shell dans la session. La sortie est ajoutée à la conversation, pour que Claude puisse l'utiliser.
+
+```
+> !git status
+> !npm run test
+```
+
+### `@fichier`
+
+Ajoute un fichier au contexte de ta question, avec l'autocomplétion du chemin.
+
+```
+> explique ce composant @src/components/Header.tsx
+```
+
+### `Shift+Tab`
+
+Change le mode de permission : `default` (manuel), `acceptEdits` et `plan`, puis `bypassPermissions` et `auto` quand ils sont disponibles.
+
+```
+[Shift+Tab] → mode acceptation automatique des modifications
+```
+
+### `Esc`
+
+Interrompt la réponse en cours, par exemple quand Claude part dans la mauvaise direction. Le travail déjà fait est conservé.
+
+### `Esc Esc`
+
+Avec du texte dans l'invite, efface le brouillon. Avec une invite vide, ouvre rewind, pour revenir à un point antérieur de la conversation et réessayer à partir de là.
+
+### Raccourcis clavier
+
+| Raccourci | Action |
+| --- | --- |
+| `?` | Affiche l'aide des raccourcis, sur une invite vide |
+| `Ctrl+B` | Envoie les commandes Bash et les agents en cours en arrière-plan |
+| `Ctrl+G` | Modifie l'invite dans ton éditeur de texte par défaut |
+| `Ctrl+L` | Redessine l'écran |
+| `Ctrl+O` | Ouvre la visionneuse de transcription, avec le détail des outils |
+| `Ctrl+R` | Recherche dans l'historique des commandes |
+| `Ctrl+S` | Met de côté l'invite, ou la restaure |
+| `Ctrl+T` | Affiche ou masque la liste de tâches de Claude |
+| `Option+P` / `Alt+P` | Change de modèle sans effacer l'invite |
+| `Option+O` / `Alt+O` | Active ou désactive le mode rapide |
+
+Sur macOS, certains raccourcis `Option` nécessitent de définir Option comme Meta dans ton terminal.
