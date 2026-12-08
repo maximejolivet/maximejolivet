@@ -23,6 +23,7 @@ My everyday tool stack, by category.
 | ---------------- | ------------------- |
 | Database         | MongoDB             |
 | Other databases  | PostgreSQL, MariaDB |
+| Fitness dataset    | exercises-dataset (github.com/hasaneyldrm/exercises-dataset) |
 | Backend services | Supabase            |
 | Backend          | Railway             |
 | Containers       | Docker, Kubernetes  |
@@ -93,6 +94,7 @@ Ma stack d'outils au quotidien, par catégorie.
 | ----------------------- | ------------------- |
 | Base de données         | MongoDB             |
 | Autres bases de données | PostgreSQL, MariaDB |
+| Jeu de données fitness | exercises-dataset (github.com/hasaneyldrm/exercises-dataset) |
 | Services backend        | Supabase            |
 | Backend                 | Railway             |
 | Conteneurs              | Docker, Kubernetes  |
