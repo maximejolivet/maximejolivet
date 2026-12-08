@@ -1,5 +1,7 @@
 # 🤖 AI agents: the 7 pillars
 
+**Start here:** read the 7 pillars in order, then find the one your current agent lacks.
+
 A mind map of how an AI agent is engineered, from the prompt to the evals.
 ## 01 · Prompt engineering: how you ask the model
 
@@ -64,6 +66,8 @@ A mind map of how an AI agent is engineered, from the prompt to the evals.
 ---
 
 # 🤖 Agents IA : les 7 piliers
+
+**Commencer ici :** lis les 7 piliers dans l'ordre, puis repère celui qui manque à ton agent actuel.
 
 Une carte mentale de la façon dont un agent IA est conçu, du prompt aux évaluations.
 ## 01 · Prompt engineering : comment tu demandes au modèle

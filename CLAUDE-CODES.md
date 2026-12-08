@@ -1,5 +1,7 @@
 # 🔑 Codes for Claude
 
+**Start here:** copy the codes you use into your Claude preferences (Settings), then type the code before your prompt.
+
 Prompt shortcuts for Claude, to use right away.
 
 **How it works:** paste the code just before your prompt, and that's it. These are not official features: the code tells Claude which mode to use. Tip: paste the list into your Claude preferences (Settings) and Claude will recognise the codes everywhere.
@@ -128,6 +130,8 @@ Prompt shortcuts for Claude, to use right away.
 ---
 
 # 🔑 100 codes secrets pour Claude
+
+**Commencer ici :** copie les codes que tu utilises dans tes préférences Claude (Réglages), puis tape le code avant ton prompt.
 
 Raccourcis de prompt pour Claude, à utiliser immédiatement.
 

@@ -1,5 +1,7 @@
 # 🧠 RAG: the 7 steps
 
+**Start here:** read the 7 steps in order. If your RAG answers are wrong, start at the step that breaks.
+
 A mind map of how a Retrieval-Augmented Generation (RAG) system is built, from raw files to evaluated answers.
 
 ## 01 · Ingest: turn raw files into clean, searchable text
@@ -65,6 +67,8 @@ A mind map of how a Retrieval-Augmented Generation (RAG) system is built, from r
 ---
 
 # 🧠 RAG : les 7 étapes
+
+**Commencer ici :** lis les 7 étapes dans l'ordre. Si tes réponses RAG sont fausses, commence à l'étape qui casse.
 
 Une carte mentale de la façon dont un système RAG (Retrieval-Augmented Generation, génération augmentée par récupération) est construit, des fichiers bruts aux réponses évaluées.
 

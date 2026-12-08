@@ -1,5 +1,7 @@
 # 🔑 Codes for ChatGPT
 
+**Start here:** copy the codes you use into ChatGPT Custom Instructions, then type the code before your prompt.
+
 Prompt shortcuts for ChatGPT, to use right away.
 
 **How it works:** paste the code just before your prompt, and that's it. These are not official features: the code tells ChatGPT which mode to use. Tip: paste the list into your Custom Instructions (Settings → Personalization) and ChatGPT will recognise the codes in every chat.
@@ -128,6 +130,8 @@ Prompt shortcuts for ChatGPT, to use right away.
 ---
 
 # 🔑 100 codes secrets pour ChatGPT
+
+**Commencer ici :** copie les codes que tu utilises dans les instructions personnalisées de ChatGPT, puis tape le code avant ton prompt.
 
 Raccourcis de prompt pour ChatGPT, à utiliser immédiatement.
 

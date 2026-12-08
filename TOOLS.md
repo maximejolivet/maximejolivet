@@ -1,12 +1,14 @@
 # 🛠️ Tools
 
+**Start here:** find your category in the table, then check the tool listed there.
+
 My everyday tool stack, by category.
 
 | Category           | Tool                       |
 | ------------------ | -------------------------- |
 | Coding             | Visual Studio Code, Cursor |
 | Code library       | GitHub                     |
-| Framework          | Nuxt,js Next.js            |
+| Framework          | Nuxt.js, Next.js            |
 | Database           | MongoDB                    |
 | ORM                | Prisma                     |
 | Logins             | Google Cloud               |
@@ -33,13 +35,15 @@ My everyday tool stack, by category.
 
 # 🛠️ Outils
 
+**Commencer ici :** repère ta catégorie dans le tableau, puis vérifie l'outil indiqué.
+
 Ma stack d'outils au quotidien, par catégorie.
 
 | Catégorie          | Outil                      |
 | ------------------ | -------------------------- |
 | Coding             | Visual Studio Code, Cursor |
 | Bibliothèque de code | GitHub                   |
-| Framework          | Nuxt,js Next.js            |
+| Framework          | Nuxt.js, Next.js            |
 | Base de données    | MongoDB                    |
 | ORM                | Prisma                     |
 | Connexions         | Google Cloud               |

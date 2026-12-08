@@ -1,8 +1,20 @@
-# 🏗️ Backend architecture: 10 patterns every engineer should know
+# 🏗️ Backend architecture: 11 patterns every engineer should know
 
-Master distributed systems design with ten patterns: how to split a system, how services talk, how to keep data consistent, and how to survive failures.
+**Start here:** read 01 Monolithic first, then the pattern that solves your current problem.
 
-## 01 · Microservices: independent deployable services
+Master distributed systems design with eleven patterns: how to split a system, how services talk, how to keep data consistent, and how to survive failures.
+
+## 01 · Monolithic architecture: one deployable application
+
+Everything lives in a single codebase, deployed as one unit, usually with one database. Modules call each other directly, inside the same process.
+
+- **Flow**: client → one application (UI, business logic, data access) → one database. Every change means deploying the whole application.
+- **Why**: simple to build, test, debug and deploy. No network calls between parts, one transaction can cover everything, low operational overhead.
+- **Example**: place an order: the order module calls the payment and stock modules in the same process, inside one database transaction.
+- **Benefit**: the fastest way to start, and often the right choice for a small team. Split it into services only when the pain is real (team size, scaling, deployment speed).
+- **Watch out**: a growing monolith becomes tightly coupled and slow to deploy. Keep clear module boundaries (a "modular monolith") so a future split stays possible.
+
+## 02 · Microservices: independent deployable services
 
 Split one big app into small domain services. Each one is built, deployed and scaled on its own.
 
@@ -11,7 +23,7 @@ Split one big app into small domain services. Each one is built, deployed and sc
 - **Example**: Place order → API gateway → Order service → Orders DB.
 - **Benefit**: ship faster with team autonomy, and scale only the services that need it.
 
-## 02 · Event-driven: asynchronous messaging
+## 03 · Event-driven: asynchronous messaging
 
 A service publishes an event. Many consumers react to it independently, without waiting.
 
@@ -20,7 +32,7 @@ A service publishes an event. Many consumers react to it independently, without 
 - **Example**: `OrderPlaced` → stock reserved → email sent → metrics updated.
 - **Benefit**: producers never need to know their consumers, so new reactions plug in without touching old code.
 
-## 03 · CQRS: separate reads from writes
+## 04 · CQRS: separate reads from writes
 
 Commands change state. Queries read views. Keep the write model and the read model apart.
 
@@ -29,7 +41,7 @@ Commands change state. Queries read views. Keep the write model and the read mod
 - **Example**: `POST /order` → command → write DB. `GET /orders` → query → read DB.
 - **Benefit**: tune and scale each side on its own, for fast queries and clean write logic.
 
-## 04 · Saga: distributed transactions
+## 05 · Saga: distributed transactions
 
 A chain of local transactions. If one step fails, compensating actions undo the earlier ones.
 
@@ -38,7 +50,7 @@ A chain of local transactions. If one step fails, compensating actions undo the 
 - **Example**: order → payment → stock (fails) → refund payment → cancel order.
 - **Benefit**: data stays consistent across services without locks, 2PC or a shared database.
 
-## 05 · Circuit breaker: fault tolerance
+## 06 · Circuit breaker: fault tolerance
 
 Wrap remote calls in a breaker. After repeated failures, it trips and fails fast. Then it recovers gradually.
 
@@ -47,7 +59,7 @@ Wrap remote calls in a breaker. After repeated failures, it trips and fails fast
 - **Example**: 5 failures → circuit `OPEN` → fallback → probe → `CLOSED`.
 - **Benefit**: stops cascading failures and keeps the system responsive when a dependency struggles.
 
-## 06 · Outbox pattern: reliable events
+## 07 · Outbox pattern: reliable events
 
 Save the business change and the event in the same database transaction. A separate relay publishes the stored events to the broker.
 
@@ -56,7 +68,7 @@ Save the business change and the event in the same database transaction. A separ
 - **Example**: order row + outbox row committed together → relay publishes to Kafka.
 - **Benefit**: the database and the published events never disagree.
 
-## 07 · Retry with exponential backoff and jitter
+## 08 · Retry with exponential backoff and jitter
 
 On a transient error (timeout, HTTP 503), wait, retry, and wait longer each time. Add random jitter so clients don't all retry at once.
 
@@ -65,7 +77,7 @@ On a transient error (timeout, HTTP 503), wait, retry, and wait longer each time
 - **Example**: a payment call times out → retry after roughly 1 s, 2 s, 4 s → then queue it for later.
 - **Benefit**: most transient failures resolve without the user noticing. Only retry operations that are safe to repeat.
 
-## 08 · Bulkhead: isolate resources
+## 09 · Bulkhead: isolate resources
 
 Give each dependency its own pool of threads, connections or queue slots, like the watertight compartments of a ship.
 
@@ -74,7 +86,7 @@ Give each dependency its own pool of threads, connections or queue slots, like t
 - **Example**: reporting is slow, but checkout still accepts orders.
 - **Benefit**: a single failing component no longer takes the whole system down.
 
-## 09 · Strangler fig: migrate a legacy system gradually
+## 10 · Strangler fig: migrate a legacy system gradually
 
 Put a facade (proxy or gateway) in front of the legacy application. Move features one at a time to new services, and remove the old code once nothing routes to it anymore.
 
@@ -83,7 +95,7 @@ Put a facade (proxy or gateway) in front of the legacy application. Move feature
 - **Example**: invoices migrated first, then customers, then orders.
 - **Benefit**: a legacy system is replaced piece by piece while it keeps running.
 
-## 10 · Idempotency keys: safe retries for writes
+## 11 · Idempotency keys: safe retries for writes
 
 The client sends a unique `Idempotency-Key` header with a write request. The server stores the key and the result. A repeated request with the same key returns the stored result instead of running again.
 
@@ -94,11 +106,23 @@ The client sends a unique `Idempotency-Key` header with a write request. The ser
 
 ---
 
-# 🏗️ Architecture backend : 10 patterns que tout ingénieur doit connaître
+# 🏗️ Architecture backend : 11 patterns que tout ingénieur doit connaître
 
-Maîtrisez la conception de systèmes distribués avec dix patterns : comment découper un système, comment les services communiquent, comment garder les données cohérentes et comment survivre aux pannes.
+**Commencer ici :** lis d'abord 01 Monolithe, puis le pattern qui résout ton problème actuel.
 
-## 01 · Microservices : services déployables indépendamment
+Maîtrisez la conception de systèmes distribués avec onze patterns : comment découper un système, comment les services communiquent, comment garder les données cohérentes et comment survivre aux pannes.
+
+## 01 · Architecture monolithique : une seule application déployable
+
+Tout vit dans une seule base de code, déployée en un seul bloc, généralement avec une seule base de données. Les modules s'appellent directement, dans le même processus.
+
+- **Flux** : client → une seule application (interface, logique métier, accès aux données) → une seule base de données. Chaque modification implique de déployer toute l'application.
+- **Pourquoi** : simple à construire, tester, déboguer et déployer. Pas d'appels réseau entre les parties, une seule transaction peut tout couvrir, faible charge opérationnelle.
+- **Exemple** : passer commande : le module commandes appelle les modules paiement et stock dans le même processus, dans une seule transaction.
+- **Bénéfice** : la façon la plus rapide de démarrer, et souvent le bon choix pour une petite équipe. On ne découpe en services que lorsque la douleur est réelle (taille de l'équipe, montée en charge, vitesse de déploiement).
+- **Attention** : un monolithe qui grossit devient fortement couplé et lent à déployer. Gardez des frontières de modules claires (un « monolithe modulaire ») pour rendre un découpage futur possible.
+
+## 02 · Microservices : services déployables indépendamment
 
 Découpez une grosse application en petits services métier. Chacun est construit, déployé et mis à l'échelle de façon autonome.
 
@@ -107,7 +131,7 @@ Découpez une grosse application en petits services métier. Chacun est construi
 - **Exemple** : passer commande → API gateway → service Commandes → base Commandes.
 - **Bénéfice** : livrer plus vite avec l'autonomie des équipes, et ne faire évoluer que les services qui en ont besoin.
 
-## 02 · Event-driven : messagerie asynchrone
+## 03 · Event-driven : messagerie asynchrone
 
 Un service publie un événement. De nombreux consommateurs y réagissent indépendamment, sans attendre.
 
@@ -116,7 +140,7 @@ Un service publie un événement. De nombreux consommateurs y réagissent indép
 - **Exemple** : `OrderPlaced` → stock réservé → email envoyé → métriques mises à jour.
 - **Bénéfice** : les producteurs n'ont pas besoin de connaître leurs consommateurs, donc de nouvelles réactions s'ajoutent sans toucher au code existant.
 
-## 03 · CQRS : séparer lectures et écritures
+## 04 · CQRS : séparer lectures et écritures
 
 Les commandes modifient l'état. Les requêtes lisent des vues. On sépare le modèle d'écriture du modèle de lecture.
 
@@ -125,7 +149,7 @@ Les commandes modifient l'état. Les requêtes lisent des vues. On sépare le mo
 - **Exemple** : `POST /order` → commande → base d'écriture. `GET /orders` → requête → base de lecture.
 - **Bénéfice** : régler et faire évoluer chaque côté indépendamment, pour des requêtes rapides et une logique d'écriture claire.
 
-## 04 · Saga : transactions distribuées
+## 05 · Saga : transactions distribuées
 
 Une chaîne de transactions locales. Si une étape échoue, des actions de compensation annulent les étapes précédentes.
 
@@ -134,7 +158,7 @@ Une chaîne de transactions locales. Si une étape échoue, des actions de compe
 - **Exemple** : commande → paiement → stock (échec) → remboursement → annulation de la commande.
 - **Bénéfice** : les données restent cohérentes entre services sans verrous, sans 2PC et sans base partagée.
 
-## 05 · Circuit breaker : tolérance aux pannes
+## 06 · Circuit breaker : tolérance aux pannes
 
 Encapsulez les appels distants dans un disjoncteur. Après des échecs répétés, il se déclenche et échoue immédiatement. Il se rétablit ensuite progressivement.
 
@@ -143,7 +167,7 @@ Encapsulez les appels distants dans un disjoncteur. Après des échecs répété
 - **Exemple** : 5 échecs → circuit `OPEN` → réponse de secours → sonde → `CLOSED`.
 - **Bénéfice** : arrête les pannes en cascade et garde le système réactif quand une dépendance faiblit.
 
-## 06 · Boîte d'envoi (outbox) : événements fiables
+## 07 · Boîte d'envoi (outbox) : événements fiables
 
 On enregistre le changement métier et l'événement dans la même transaction de base de données. Un processus séparé publie ensuite les événements stockés sur le broker.
 
@@ -152,7 +176,7 @@ On enregistre le changement métier et l'événement dans la même transaction d
 - **Exemple** : ligne de commande + ligne de boîte d'envoi validées ensemble → le relais publie sur Kafka.
 - **Bénéfice** : la base de données et les événements publiés ne se contredisent jamais.
 
-## 07 · Retry avec backoff exponentiel et jitter
+## 08 · Retry avec backoff exponentiel et jitter
 
 Sur une erreur passagère (timeout, HTTP 503), on attend puis on réessaie, avec une attente qui double à chaque fois. On ajoute un délai aléatoire (jitter) pour que les clients ne réessaient pas tous en même temps.
 
@@ -161,7 +185,7 @@ Sur une erreur passagère (timeout, HTTP 503), on attend puis on réessaie, avec
 - **Exemple** : un appel de paiement expire → nouvel essai après environ 1 s, 2 s, 4 s → mise en file d'attente.
 - **Bénéfice** : la plupart des pannes passagères se résolvent sans que l'utilisateur ne s'en aperçoive. Ne réessayer que les opérations sans risque à répéter.
 
-## 08 · Bulkhead : isoler les ressources
+## 09 · Bulkhead : isoler les ressources
 
 Chaque dépendance reçoit son propre pool de threads, de connexions ou de files d'attente, comme les compartiments étanches d'un navire.
 
@@ -170,7 +194,7 @@ Chaque dépendance reçoit son propre pool de threads, de connexions ou de files
 - **Exemple** : le reporting ralentit, mais la commande continue d'accepter des achats.
 - **Bénéfice** : un seul composant défaillant ne fait plus tomber tout le système.
 
-## 09 · Strangler fig : migrer progressivement un système legacy
+## 10 · Strangler fig : migrer progressivement un système legacy
 
 On place une façade (proxy ou gateway) devant l'application legacy. On déplace les fonctionnalités une à une vers de nouveaux services, et on supprime l'ancien code quand plus rien ne l'appelle.
 
@@ -179,7 +203,7 @@ On place une façade (proxy ou gateway) devant l'application legacy. On déplace
 - **Exemple** : factures migrées en premier, puis clients, puis commandes.
 - **Bénéfice** : un système legacy est remplacé morceau par morceau pendant qu'il continue de tourner.
 
-## 10 · Clés d'idempotence : des réessais sûrs pour les écritures
+## 11 · Clés d'idempotence : des réessais sûrs pour les écritures
 
 Le client envoie un en-tête `Idempotency-Key` unique avec une requête d'écriture. Le serveur mémorise la clé et le résultat. Une requête répétée avec la même clé renvoie le résultat mémorisé au lieu de s'exécuter à nouveau.
 

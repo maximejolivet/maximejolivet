@@ -1,5 +1,7 @@
 # CLAUDE CODE COMMANDS
 
+**Start here:** type `/help` in a session, then search this page for the command you need.
+
 Reference for Claude Code commands, with examples. Checked against Claude Code 2.1.327 (November 2026). For the full, up-to-date list, type `/help` in a session or read the [official commands reference](https://code.claude.com/docs/en/commands).
 
 ---
@@ -734,6 +736,8 @@ On macOS, some `Option` shortcuts require setting Option as Meta in your termina
 ---
 
 # COMMANDES CLAUDE CODE
+
+**Commencer ici :** tape `/help` dans une session, puis cherche sur cette page la commande dont tu as besoin.
 
 Référence des commandes de Claude Code, avec des exemples. Vérifiée avec Claude Code 2.1.327 (novembre 2026). Pour la liste complète et à jour, tape `/help` dans une session ou consulte la [référence officielle des commandes](https://code.claude.com/docs/en/commands).
 
