@@ -6,11 +6,11 @@ I'm **Max** - a passionate **developer**, tech enthusiast, and lifelong learner.
 
 ## 🚀 What I do
 
-- 💻 **Full-stack web development** with **PHP** (**Laravel**, **Symfony**, **WordPress**, **Drupal**)
-- 🎨 **Modern frontend development** with **Vue.js, Nuxt.js, React, Angular**
-- 🤖 **AI integration & chatbots** with **RAG**, **LLMs** and **agentic workflows**
+- 💻 **Full-stack web development** with [**PHP**](https://www.php.net) ([**Laravel**](https://laravel.com), [**Symfony**](https://symfony.com), [**WordPress**](https://wordpress.org), [**Drupal**](https://www.drupal.org))
+- 🎨 **Modern frontend development** with [**Vue.js**](https://vuejs.org), [**Nuxt.js**](https://nuxt.com), [**React**](https://react.dev), [**Angular**](https://angular.dev)
+- 🤖 **AI integration & chatbots** with [**RAG**](https://en.wikipedia.org/wiki/Retrieval-augmented_generation), [**LLMs**](https://en.wikipedia.org/wiki/Large_language_model) and **agentic workflows**
 - ⚡ **Performance optimization**, **accessibility** & **SEO**
-- 📚 **Learning and hands-on practice** around **AI** (agents, local LLMs, coding agents, skills, RAG), **new technologies** (Java, Spring Boot, Python, Django, React, Angular, TypeScript) and **DevOps**
+- 📚 **Learning and hands-on practice** around **AI** (agents, local LLMs, coding agents, skills, RAG), **new technologies** ([**Java**](https://www.java.com), [**Spring Boot**](https://spring.io/projects/spring-boot), [**Python**](https://www.python.org), [**Django**](https://www.djangoproject.com), [**React**](https://react.dev), [**Angular**](https://angular.dev), [**TypeScript**](https://www.typescriptlang.org)) and **DevOps**
 
 ## 💼 Tech Stack
 
@@ -45,7 +45,6 @@ I'm **Max** - a passionate **developer**, tech enthusiast, and lifelong learner.
 ## 🤖 GitHub repos on AI
 
 A **curated list of AI repositories** I follow: coding agents, Claude skills, prompts, design and security → [IA.md](IA.md)
-
 ## 📊 GitHub Stats
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maximejolivet&theme=default)
@@ -63,4 +62,74 @@ A **curated list of AI repositories** I follow: coding agents, Claude skills, pr
 ---
 
 Thanks for stopping by! Have a great day 😊
+
+---
+
+# 🇫🇷 Version française
+
+# Bonjour 👋
+
+Bienvenue sur mon profil GitHub !
+
+Je suis **Max**, un **développeur** passionné, curieux de technologies et apprenant à vie.
+
+## 🚀 Ce que je fais
+
+- 💻 **Développement web full-stack** avec [**PHP**](https://www.php.net) ([**Laravel**](https://laravel.com), [**Symfony**](https://symfony.com), [**WordPress**](https://wordpress.org), [**Drupal**](https://www.drupal.org))
+- 🎨 **Développement frontend moderne** avec [**Vue.js**](https://vuejs.org), [**Nuxt.js**](https://nuxt.com), [**React**](https://react.dev), [**Angular**](https://angular.dev)
+- 🤖 **Intégration d'IA et chatbots** avec [**RAG**](https://fr.wikipedia.org/wiki/Génération_augmentée_par_récupération), [**LLM**](https://fr.wikipedia.org/wiki/Grand_modèle_de_langage) et **workflows agentiques**
+- ⚡ **Optimisation des performances**, **accessibilité** et **SEO**
+- 📚 **Apprentissage et pratique** autour de l'**IA** (agents, LLM en local, agents de codage, skills, RAG), des **nouvelles technologies** ([**Java**](https://www.java.com), [**Spring Boot**](https://spring.io/projects/spring-boot), [**Python**](https://www.python.org), [**Django**](https://www.djangoproject.com), [**React**](https://react.dev), [**Angular**](https://angular.dev), [**TypeScript**](https://www.typescriptlang.org)) et du **DevOps**
+
+## 💼 Stack technique
+
+| Catégorie | Stack |
+| --- | --- |
+| **Langages** | ![Langages](assets/tech-stack/languages.svg) |
+| **Frontend** | ![Frontend](assets/tech-stack/frontend.svg) |
+| **Backend & CMS** | ![Backend et CMS](assets/tech-stack/backend-cms.svg) |
+| **Bases de données** | ![Bases de données](assets/tech-stack/databases.svg) |
+| **DevOps & Cloud** | ![DevOps et Cloud](assets/tech-stack/devops-cloud.svg) |
+| **Outils & environnement** | ![Outils et environnement](assets/tech-stack/tools.svg)<br>![Outils de projet et d'analytics](assets/tech-stack/project-analytics.svg) |
+| **Auto-formation** | ![Auto-formation](assets/tech-stack/self-training.svg)<br>Apprentissage et pratique à travers des projets personnels |
+
+## ⭐ Projets phares
+
+| Projet | Description | Stack |
+| --- | --- | --- |
+| [symfony-nuxt-ia-rag-chatbot](https://github.com/maximejolivet/symfony-nuxt-ia-rag-chatbot) | **Chatbot administrable** avec **RAG** (Qdrant) et du **tool-calling LLM** réel, fonctionnant avec des modèles Ollama en local ou dans le cloud → [ia.maxime.bzh](https://ia.maxime.bzh) | Voir la version anglaise ci-dessus |
+| [max-coding-agents-skills](https://github.com/maximejolivet/max-coding-agents-skills) | **Plugin pour Claude Code et Codex** avec des skills spécialisés et des sous-agents en lecture seule pour développer, relire, tester, livrer et sécuriser des applications, de la première ligne de code à la production | Voir la version anglaise ci-dessus |
+| [portfolio](https://github.com/maximejolivet/portfolio) | Mon **portfolio personnel** → [maxime.bzh](https://maxime.bzh) | Voir la version anglaise ci-dessus |
+| [ludmigo](https://github.com/maximejolivet/ludmigo) | **Plateforme communautaire** pour partager et découvrir des **jeux de société** et mettre en relation joueurs et lieux de jeu, sur web et mobile | Voir la version anglaise ci-dessus |
+| [defis-photo](https://github.com/maximejolivet/defis-photo) | **Application de défis photo** pour **web, iOS et Android** : inscription, envoi de photos, galerie, classement et diaporama, avec des implémentations d'API en Laravel, Symfony, NestJS et Express | Voir la version anglaise ci-dessus |
+| [pomodoro-accessibility](https://github.com/maximejolivet/pomodoro-accessibility) | **Minuteur visuel accessible** pour les personnes autistes, TDAH, DYS et autres neuro-atypiques, disponible en **7 langues** sur **web, iOS, Android et bureau** → [pomodoro.maxime.bzh](https://pomodoro.maxime.bzh) | Voir la version anglaise ci-dessus |
+| [tailwindcss4-wordpress](https://github.com/maximejolivet/tailwindcss4-wordpress) | **Starter WordPress 7** sur Bedrock avec Timber, Vite et Tailwind CSS 4 | Voir la version anglaise ci-dessus |
+| [tailwindcss4-drupal](https://github.com/maximejolivet/tailwindcss4-drupal) | **Starter Drupal 11** avec Vite et Tailwind CSS 4 | Voir la version anglaise ci-dessus |
+| [labs-drupal](https://github.com/maximejolivet/labs-drupal) | **Labs Drupal** : modules et thèmes personnalisés réunis au même endroit | Voir la version anglaise ci-dessus |
+| Java & Spring Boot | **Cours en français** avec exercices et corrigés : **13 modules**, de la syntaxe Java au déploiement de microservices → [java-springboot.maxime.bzh](https://java-springboot.maxime.bzh) | Voir la version anglaise ci-dessus |
+| PHP 7 à 8.5 | **Cours en français** avec exercices et corrigés : **17 modules**, de la syntaxe PHP 7 aux nouveautés de PHP 8.5, frameworks et déploiement → [php.maxime.bzh](https://php.maxime.bzh) | Voir la version anglaise ci-dessus |
+
+👉 [Voir tous mes dépôts](https://github.com/maximejolivet?tab=repositories)
+
+## 🤖 Dépôts GitHub sur l'IA
+
+Une **liste sélectionnée de dépôts IA** que je suis : agents de codage, skills Claude, prompts, design et sécurité → [IA.md](IA.md)
+
+## 📊 Statistiques GitHub
+
+![Statistiques GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maximejolivet&theme=default)
+![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=maximejolivet&layout=compact&hide_border=true)
+
+![Série GitHub](https://streak-stats.demolab.com?user=maximejolivet&hide_border=true)
+
+## 📫 Restons en contact
+
+- [LinkedIn](https://www.linkedin.com/in/jolivetmaxime)
+- [Portfolio](https://maxime.bzh)
+- [Curriculum vitæ](https://maxime.bzh/fr/cv)
+- E-mail : maximejolivet.pro@gmail.com
+
+---
+
+Merci de votre passage ! Bonne journée 😊
 
