@@ -18,7 +18,7 @@ A curated selection of repositories around AI, coding agents and LLMs.
 - [🧩 MCP servers](#-mcp-servers-3-repos)
 - [💬 Prompts](#-prompts-1-repo)
 - [🔧 Data & Web Tools](#-data--web-tools-7-repos)
-- [🎨 Design & UI generation](#-design--ui-generation-11-repos)
+- [🎨 Design & UI generation](#-design--ui-generation-12-repos)
 - [🔒 Security](#-security-3-repos)
 
 ## 🤖 Coding agents & Claude Code (22 repos)
@@ -119,7 +119,7 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Strip AI provenance marks (Unicode, bidirectional text, EXIF, XMP) from images, docs |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | What the internet said on a topic over the last 30 days, across social platforms |
 
-## 🎨 Design & UI generation (11 repos)
+## 🎨 Design & UI generation (12 repos)
 
 | Repo | Description |
 | --- | --- |
@@ -134,6 +134,7 @@ A curated selection of repositories around AI, coding agents and LLMs.
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski's design engineering skills: beautiful, smooth interface animations |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Production-grade web animation with GSAP |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Build videos in code with React: programmatic, repeatable, no timeline editor |
+| [Saivion/SwiftPieces](https://github.com/Saivion/SwiftPieces) | Library of designed SwiftUI components with built-in motion, haptics and states, installed via one Swift file, a CLI or AI-assisted setup |
 
 ## 🔒 Security (3 repos)
 
@@ -286,7 +287,7 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Supprimer marques provenance IA (Unicode, bidirectionnel, EXIF, XMP) des images/docs |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Ce que le web a dit sur un sujet pendant les 30 derniers jours, sur les réseaux sociaux |
 
-## 🎨 Génération de design et interface utilisateur (11 repos)
+## 🎨 Génération de design et interface utilisateur (12 repos)
 
 | Dépôt | Description |
 | --- | --- |
@@ -301,6 +302,7 @@ Une sélection de dépôts autour de l'IA, des agents de codage et des LLM.
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills de design engineering d'Emil Kowalski : animations d'interface belles et fluides |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Animation web de niveau production avec GSAP |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Créer des vidéos en code avec React : programmatique, reproductible, sans éditeur de timeline |
+| [Saivion/SwiftPieces](https://github.com/Saivion/SwiftPieces) | Bibliothèque de composants SwiftUI soignés, avec animations, retours haptiques et états intégrés, installables via un seul fichier Swift, une CLI ou une installation assistée par IA |
 
 ## 🔒 Sécurité (3 repos)
 
