@@ -48,7 +48,6 @@ A **curated list of AI repositories** I follow: coding agents, Claude skills, pr
 ## 📊 GitHub Stats
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maximejolivet&theme=default)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maximejolivet&layout=compact&hide_border=true)
 
 ![GitHub streak](https://streak-stats.demolab.com?user=maximejolivet&hide_border=true)
 
@@ -114,20 +113,6 @@ Je suis **Max**, un **développeur** passionné, curieux de technologies et appr
 ## 🤖 Dépôts GitHub sur l'IA
 
 Une **liste sélectionnée de dépôts IA** que je suis : agents de codage, skills Claude, prompts, design et sécurité → [IA.md](IA.md)
-
-## 📊 Statistiques GitHub
-
-![Statistiques GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maximejolivet&theme=default)
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=maximejolivet&layout=compact&hide_border=true)
-
-![Série GitHub](https://streak-stats.demolab.com?user=maximejolivet&hide_border=true)
-
-## 📫 Restons en contact
-
-- [LinkedIn](https://www.linkedin.com/in/jolivetmaxime)
-- [Portfolio](https://maxime.bzh)
-- [Curriculum vitæ](https://maxime.bzh/fr/cv)
-- E-mail : maximejolivet.pro@gmail.com
 
 ---
 
